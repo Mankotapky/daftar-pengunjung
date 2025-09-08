@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Daftar Pengunjung Online Gratis</title>
+  <title>Daftar Pengunjung Online</title>
   <style>
     body { font-family: Arial, sans-serif; background: #f9fafb; margin: 0; padding: 20px; }
     h1 { font-size: 1.5em; }
@@ -21,7 +21,7 @@
 </head>
 <body>
   <div class="container">
-    <h1>📋 Daftar Pengunjung Online (Gratis)</h1>
+    <h1>📋 Daftar Pengunjung</h1>
     <p><small>Data tersimpan di browser (localStorage). Tidak butuh server atau database.</small></p>
 
     <div class="card">
